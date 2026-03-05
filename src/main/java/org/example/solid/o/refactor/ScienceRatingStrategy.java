@@ -1,0 +1,9 @@
+package org.example.solid.o.refactor;
+
+public class ScienceRatingStrategy implements RatingStrategy {
+
+    @Override
+    public double calculate(int reviewCount) {
+        return Math.min(5, reviewCount * 0.15 + 2.5);
+    }
+}
